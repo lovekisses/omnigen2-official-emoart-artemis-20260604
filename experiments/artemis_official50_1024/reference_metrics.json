@@ -1,0 +1,18 @@
+{
+  "images_dir": "eval_results/omnigen2_artemis_val_t2i_official50_1024",
+  "sample_manifest_path": null,
+  "results_json_path": "eval_results/omnigen2_artemis_val_t2i_official50_1024/t2i_results.json",
+  "metrics_dir": "storage/reports/eval_bundles/omnigen2_artemis_val_t2i_official50_1024/reference_metrics",
+  "results_name": "reference_metrics",
+  "num_images": 1487,
+  "device": "cuda:0",
+  "batch_size": 256,
+  "num_workers": 16,
+  "fid": 117.8762021164238,
+  "inception_score_mean": 14.301107406616211,
+  "inception_score_std": 1.046448572754331,
+  "clip_score_mean": 27.435537352366342,
+  "clip_model": "openai/clip-vit-large-patch14-336",
+  "clip_pretrained": null,
+  "clip_scores_csv": "storage/reports/eval_bundles/omnigen2_artemis_val_t2i_official50_1024/reference_metrics/results/reference_metrics_clip_scores.csv"
+}
